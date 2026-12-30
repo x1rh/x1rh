@@ -51,23 +51,21 @@ Here are some ideas to get you started:
 - [tinyweb](https://github.com/x1rh/tinyweb)  - 用 Go 实现的一个 Web 框架
 - [customproto](https://github.com/x1rh/customproto) - 一个基于 TCP 实现的简单应用层协议
 - [delayqueue](https://github.com/x1rh/delayqueue)  - 使用时间轮在 kafka 上实现的延迟队列
+- [react-flask-blog](https://github.com/x1rh/lrhaoo) - 基于react/redux+flask+jwt的前后端分离的个人博客
+- [GoMall](https://github.com/x1rh/micro-mall) - 基于分布式事务的秒杀商城，使用go-zero和dtm
 
 
-
-### [**Other**](https://github.com/1lrh/repository)
-- **algorithm**
-  - [ACAutomation](https://github.com/x1rh/ACAutomaton) - 数据结构和算法, hdu, leetcode, codeforces, luogu等多个程序竞赛平台的题解
-- **DevOps**
+### **DevOps**
   - [certbot](https://github.com/x1rh/certbot) - Automate HTTPS certificate issuance using `certbot` with the HTTP-01 challenge.
   - [PaaS](https://github.com/1lrh/paas) - 使用各种开源软件在 Kubernetes 上搭建的简易 PaaS 
   - [k3s-demo](https://github.com/1lrh/k3s-demo)
     - [hello](https://github.com/1lrh/hello) - the example of GitOps pipeline using tekton, argocd
     - [hello-deployments](https://github.com/1lrh/hello-deployments) - deployment of [hello](https://github.com/1lrh/hello)
 
-    
-- **application**
-  - [react-flask-blog](https://github.com/x1rh/lrhaoo) - 基于react/redux+flask+jwt的前后端分离的个人博客
-  - [GoMall](https://github.com/x1rh/micro-mall) - 基于分布式事务的秒杀商城，使用go-zero和dtm
+
+### **algorithm**
+  - [ACAutomation](https://github.com/x1rh/ACAutomaton) - 数据结构和算法, hdu, leetcode, codeforces, luogu等多个程序竞赛平台的题解
+
 
 
 <h2 align="left">Languages and Tools:</h2>
@@ -84,7 +82,6 @@ Here are some ideas to get you started:
     <td style="border: none; padding: 0 5px;"><a href="https://www.docker.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/></a></td>
     <td style="border: none; padding: 0 5px;"><a href="https://kubernetes.io"><img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/></a></td>
     <td style="border: none; padding: 0 5px;"><a href="https://www.jenkins.io"><img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="40" height="40"/></a></td>
-    <td style="border: none; padding: 0 5px;"><a href="https://www.vagrantup.com/"><img src="https://www.vectorlogo.zone/logos/vagrantup/vagrantup-icon.svg" alt="vagrant" width="40" height="40"/></a></td>
     <td style="border: none; padding: 0 5px;"><a href="https://ubuntu.com/"><img src="https://assets.ubuntu.com/v1/8114528b-picto-ubuntu-orange.png" alt="ubuntu" width="40" height="40"/></a></td>
     <td style="border: none; padding: 0 5px;"><a href="https://www.vim.org/"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Vimlogo.svg/120px-Vimlogo.svg.png" alt="vim" width="40" height="40"/></a></td>
   </tr>
